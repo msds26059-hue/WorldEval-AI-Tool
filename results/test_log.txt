@@ -1,0 +1,56 @@
+test_actual_dashboard_served (test_api.API.test_actual_dashboard_served) ... 127.0.0.1 - - [15/Dec/2026 15:02:01] "GET / HTTP/1.1" 200 -
+ok
+test_bad_training_algorithm_returns_400 (test_api.API.test_bad_training_algorithm_returns_400) ... 127.0.0.1 - - [15/Dec/2026 15:02:01] "POST /train HTTP/1.1" 400 -
+ok
+test_csv_upload_and_model_predict (test_api.API.test_csv_upload_and_model_predict) ... 127.0.0.1 - - [15/Dec/2026 15:02:01] "GET /sample HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 15:02:01] "POST /evaluate HTTP/1.1" 200 -
+ok
+test_empty_body_returns_400 (test_api.API.test_empty_body_returns_400) ... 127.0.0.1 - - [15/Dec/2026 15:02:01] "POST /evaluate HTTP/1.1" 400 -
+ok
+test_malformed_csv_returns_400 (test_api.API.test_malformed_csv_returns_400) ... 127.0.0.1 - - [15/Dec/2026 15:02:01] "POST /evaluate HTTP/1.1" 400 -
+ok
+test_path_traversal_unavailable (test_api.API.test_path_traversal_unavailable) ... 127.0.0.1 - - [15/Dec/2026 15:02:01] "GET /../app.py HTTP/1.1" 404 -
+ok
+test_retrain_switch_algorithm (test_api.API.test_retrain_switch_algorithm) ... 127.0.0.1 - - [15/Dec/2026 15:02:02] "POST /train HTTP/1.1" 200 -
+ok
+test_startup_health (test_api.API.test_startup_health) ... 127.0.0.1 - - [15/Dec/2026 15:02:02] "GET /health HTTP/1.1" 200 -
+ok
+test_conflicting_commands (test_core.DataContracts.test_conflicting_commands) ... ok
+test_duplicate_headers (test_core.DataContracts.test_duplicate_headers) ... ok
+test_duplicate_step (test_core.DataContracts.test_duplicate_step) ... ok
+test_empty (test_core.DataContracts.test_empty) ... ok
+test_inconsistent_row_width (test_core.DataContracts.test_inconsistent_row_width) ... ok
+test_missing_coordinate (test_core.DataContracts.test_missing_coordinate) ... ok
+test_nonfinite (test_core.DataContracts.test_nonfinite) ... ok
+test_noninteger_steps (test_core.DataContracts.test_noninteger_steps) ... ok
+test_oversized_body (test_core.DataContracts.test_oversized_body) ... ok
+test_reference_pair_required (test_core.DataContracts.test_reference_pair_required) ... ok
+test_required_columns (test_core.DataContracts.test_required_columns) ... ok
+test_step_gap (test_core.DataContracts.test_step_gap) ... ok
+test_unknown_command (test_core.DataContracts.test_unknown_command) ... ok
+test_unsorted_steps_reordered (test_core.DataContracts.test_unsorted_steps_reordered) ... ok
+test_valid_and_bom (test_core.DataContracts.test_valid_and_bom) ... ok
+test_binary_prevalence_and_majority_baseline (test_core.ModelAndMetrics.test_binary_prevalence_and_majority_baseline) ... ok
+test_calibration_does_not_change_argmax (test_core.ModelAndMetrics.test_calibration_does_not_change_argmax) ... ok
+test_classifier_features_ignore_command (test_core.ModelAndMetrics.test_classifier_features_ignore_command) ... ok
+test_constant_reference_no_division_by_zero (test_core.ModelAndMetrics.test_constant_reference_no_division_by_zero) ... ok
+test_copy_across_split_rejected (test_core.ModelAndMetrics.test_copy_across_split_rejected) ... ok
+test_features_translation_invariant (test_core.ModelAndMetrics.test_features_translation_invariant) ... ok
+test_group_disjointness_and_hashes (test_core.ModelAndMetrics.test_group_disjointness_and_hashes) ... ok
+test_json_has_no_nonfinite_values (test_core.ModelAndMetrics.test_json_has_no_nonfinite_values) ... ok
+test_missing_labels_never_use_command_as_truth (test_core.ModelAndMetrics.test_missing_labels_never_use_command_as_truth) ... ok
+test_missing_reference_is_unavailable (test_core.ModelAndMetrics.test_missing_reference_is_unavailable) ... ok
+test_moving_and_stay_geometry_bounds (test_core.ModelAndMetrics.test_moving_and_stay_geometry_bounds) ... ok
+test_policy_outcome_is_not_action_match (test_core.ModelAndMetrics.test_policy_outcome_is_not_action_match) ... ok
+test_probabilities_normalized (test_core.ModelAndMetrics.test_probabilities_normalized) ... ok
+test_reference_error_known_and_origin_alignment (test_core.ModelAndMetrics.test_reference_error_known_and_origin_alignment) ... ok
+test_repeated_policy_task_rejected_for_rank (test_core.ModelAndMetrics.test_repeated_policy_task_rejected_for_rank) ... ok
+test_roundtrip_csv (test_core.ModelAndMetrics.test_roundtrip_csv) ... ok
+test_scene_overlap_rejected (test_core.ModelAndMetrics.test_scene_overlap_rejected) ... ok
+test_single_class_fit_rejected (test_core.ModelAndMetrics.test_single_class_fit_rejected) ... ok
+test_unmatched_policy_validation_unavailable (test_core.ModelAndMetrics.test_unmatched_policy_validation_unavailable) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 3.986s
+
+OK

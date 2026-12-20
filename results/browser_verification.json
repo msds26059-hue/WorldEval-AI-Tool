@@ -1,0 +1,12 @@
+{
+  "status": "blocked",
+  "checks_passed": [],
+  "count": 0,
+  "reason": "Chromium executable absent; /usr/bin/chromium is only a wrapper. Standard Playwright browser installation returned HTTP 403 from cdn.playwright.dev. Parent cloud browser could not access the workspace local app (different service).",
+  "rendered_screenshots_available": false,
+  "manual_followup": "Start python app.py, install a supported browser, then run python experiments/browser_smoke.py.",
+  "javascript_syntax_check": {
+    "command": "node --check assets/app.js",
+    "exit_code": 0
+  }
+}

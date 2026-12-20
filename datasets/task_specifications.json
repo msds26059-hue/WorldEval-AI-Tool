@@ -1,0 +1,842 @@
+[
+  {
+    "task_id": "task-000",
+    "command": "left",
+    "goal": [
+      -9.188732127708413,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-001",
+    "command": "right",
+    "goal": [
+      9.189713499725697,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-002",
+    "command": "up",
+    "goal": [
+      0.0,
+      7.857847644030715
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-003",
+    "command": "down",
+    "goal": [
+      0.0,
+      -7.748970971354901
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-004",
+    "command": "stay",
+    "goal": [
+      0.0,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-005",
+    "command": "left",
+    "goal": [
+      -9.022780850213746,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-006",
+    "command": "right",
+    "goal": [
+      8.598632612692299,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-007",
+    "command": "up",
+    "goal": [
+      0.0,
+      7.575542928381477
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-008",
+    "command": "down",
+    "goal": [
+      0.0,
+      -10.121165223888815
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      0.0,
+      -5.060582611944407
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-009",
+    "command": "stay",
+    "goal": [
+      0.0,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-010",
+    "command": "left",
+    "goal": [
+      -8.554990455889342,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      -4.277495227944671,
+      0.0
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-011",
+    "command": "right",
+    "goal": [
+      8.126157929437547,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      4.063078964718773,
+      0.0
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-012",
+    "command": "up",
+    "goal": [
+      0.0,
+      9.483774272208695
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-013",
+    "command": "down",
+    "goal": [
+      0.0,
+      -9.963165106473827
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      0.0,
+      -4.981582553236914
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-014",
+    "command": "stay",
+    "goal": [
+      0.0,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-015",
+    "command": "left",
+    "goal": [
+      -10.482065575588384,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      -5.241032787794192,
+      0.0
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-016",
+    "command": "right",
+    "goal": [
+      9.53245002057775,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      4.766225010288875,
+      0.0
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-017",
+    "command": "up",
+    "goal": [
+      0.0,
+      9.459211509934173
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-018",
+    "command": "down",
+    "goal": [
+      0.0,
+      -11.421345959200952
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-019",
+    "command": "stay",
+    "goal": [
+      0.0,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-020",
+    "command": "left",
+    "goal": [
+      -9.310816031612985,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-021",
+    "command": "right",
+    "goal": [
+      9.092981441172132,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-022",
+    "command": "up",
+    "goal": [
+      0.0,
+      7.792313341953635
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      0.0,
+      3.8961566709768176
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-023",
+    "command": "down",
+    "goal": [
+      0.0,
+      -10.975276049609082
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-024",
+    "command": "stay",
+    "goal": [
+      0.0,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-025",
+    "command": "left",
+    "goal": [
+      -9.745744176943488,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      -4.872872088471744,
+      0.0
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-026",
+    "command": "right",
+    "goal": [
+      10.22559357573014,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      5.11279678786507,
+      0.0
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-027",
+    "command": "up",
+    "goal": [
+      0.0,
+      10.798641197835707
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      0.0,
+      5.399320598917853
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-028",
+    "command": "down",
+    "goal": [
+      0.0,
+      -10.528951392078945
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-029",
+    "command": "stay",
+    "goal": [
+      0.0,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-030",
+    "command": "left",
+    "goal": [
+      -9.365576124093785,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      -4.6827880620468925,
+      0.0
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-031",
+    "command": "right",
+    "goal": [
+      8.008465378142219,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      4.0042326890711095,
+      0.0
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-032",
+    "command": "up",
+    "goal": [
+      0.0,
+      9.22267935520947
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-033",
+    "command": "down",
+    "goal": [
+      0.0,
+      -8.64153993353962
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-034",
+    "command": "stay",
+    "goal": [
+      0.0,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-035",
+    "command": "left",
+    "goal": [
+      -8.441251135336445,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-036",
+    "command": "right",
+    "goal": [
+      9.992208621203735,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-037",
+    "command": "up",
+    "goal": [
+      0.0,
+      8.386378720261089
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      0.0,
+      4.193189360130544
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-038",
+    "command": "down",
+    "goal": [
+      0.0,
+      -10.161813517098292
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-039",
+    "command": "stay",
+    "goal": [
+      0.0,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-040",
+    "command": "left",
+    "goal": [
+      -8.44757672789891,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      -4.223788363949455,
+      0.0
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-041",
+    "command": "right",
+    "goal": [
+      7.981467067390046,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-042",
+    "command": "up",
+    "goal": [
+      0.0,
+      11.036747932422415
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-043",
+    "command": "down",
+    "goal": [
+      0.0,
+      -10.07039079843101
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-044",
+    "command": "stay",
+    "goal": [
+      0.0,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-045",
+    "command": "left",
+    "goal": [
+      -8.381936913995567,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      -4.190968456997783,
+      0.0
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-046",
+    "command": "right",
+    "goal": [
+      10.832266605057766,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-047",
+    "command": "up",
+    "goal": [
+      0.0,
+      8.317081279341288
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-048",
+    "command": "down",
+    "goal": [
+      0.0,
+      -10.771807513837516
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      0.0,
+      -5.385903756918758
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-049",
+    "command": "stay",
+    "goal": [
+      0.0,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-050",
+    "command": "left",
+    "goal": [
+      -8.8600828085206,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      -4.4300414042603,
+      0.0
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-051",
+    "command": "right",
+    "goal": [
+      7.880190354283613,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-052",
+    "command": "up",
+    "goal": [
+      0.0,
+      10.484936420985381
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-053",
+    "command": "down",
+    "goal": [
+      0.0,
+      -7.889684731685184
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-054",
+    "command": "stay",
+    "goal": [
+      0.0,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-055",
+    "command": "left",
+    "goal": [
+      -10.843809220924559,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-056",
+    "command": "right",
+    "goal": [
+      8.059776592880926,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      4.029888296440463,
+      0.0
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-057",
+    "command": "up",
+    "goal": [
+      0.0,
+      9.646222599597875
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  },
+  {
+    "task_id": "task-058",
+    "command": "down",
+    "goal": [
+      0.0,
+      -11.487003761121745
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      0.0,
+      -5.743501880560872
+    ],
+    "obstacle_radius": 1.15
+  },
+  {
+    "task_id": "task-059",
+    "command": "stay",
+    "goal": [
+      0.0,
+      0.0
+    ],
+    "goal_radius": 1.6,
+    "obstacle_center": [
+      100.0,
+      100.0
+    ],
+    "obstacle_radius": 0.0
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "python_compileall": {
+    "command": "python -m compileall -q app.py src experiments tests",
+    "exit_code": 0
+  },
+  "javascript_syntax": {
+    "command": "node --check assets/app.js",
+    "exit_code": 0
+  },
+  "unittest": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests": 42,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": 3.986,
+    "status": "passed",
+    "log": "results/test_log.txt"
+  },
+  "http_functionality": "Tests start a real local server and exercise CSV upload, model retraining, startup health and malformed-input errors.",
+  "browser_visual_check": "blocked; see results/browser_verification.json",
+  "windows_tested": false,
+  "python_311_tested": false,
+  "python_actual": "3.12.16",
+  "operating_system": "Linux"
+}

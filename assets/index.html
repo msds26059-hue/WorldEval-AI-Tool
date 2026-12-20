@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>WorldEval-TTDS | Action-Grounded Trajectory Audit</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<header>
+  <div class="topline"><span class="brand">WORLD<span>EVAL</span> <b>TTDS</b></span><span>Uzair Nawaz · MSDS26059 · ITU Lahore</span></div>
+  <div class="hero"><div><p class="eyebrow">ACTION-GROUNDED TRAJECTORY AUDIT</p><h1>Does the observed motion<br>follow the command?</h1><p class="lead">Train a motion classifier, inspect command consistency, and compare trajectories with independent task outcomes.</p></div><aside><span class="pill">SYNTHETIC PROOF OF CONCEPT</span><p>2D trajectories · five actions<br>CPU execution · no API keys</p><small>Independent educational project.<br>Not Li et al.’s WorldEval framework.</small></aside></div>
+  <nav><a href="#data-panel">01 Data</a><a href="#model-panel">02 Model</a><a href="#analysis">03 Analysis</a><a href="#methodology">04 Methodology</a></nav>
+</header>
+<main>
+  <p class="scope-note"><strong>Scope:</strong> This tool uses synthetic training data. It does not run a video world model, track objects, or establish real robot performance.</p>
+  <div class="two-col setup">
+    <section id="data-panel"><p class="eyebrow">01 / DATA</p><h2>Load and validate trajectories</h2>
+      <p>CSV columns: <code>policy, episode, step, command, x, y</code>. Optional reference coordinates, observed-action labels and task outcomes enable additional checks.</p>
+      <div class="button-row"><button id="demo">Load synthetic demo</button><a class="button secondary" href="/sample" download="sample_evaluation.csv">Sample CSV</a></div>
+      <div class="upload"><label for="file">Upload your evaluation CSV</label><input id="file" type="file" accept=".csv,text/csv"><button id="upload" class="secondary">Validate &amp; evaluate</button></div>
+      <p class="fine">Five actions: left, right, up, down, stay. Positive y is up. At least five equally spaced samples per episode; one fixed command. Maximum 8 MB. Missing coordinates are rejected.</p>
+      <p id="error" role="alert" aria-live="polite"></p><p id="status" class="fine" aria-live="polite">Preparing the local model…</p>
+    </section>
+    <section id="model-panel"><p class="eyebrow">02 / MODEL</p><h2>Train an observed-action classifier</h2>
+      <div class="button-row"><label class="sr-only" for="algorithm">Algorithm</label><select id="algorithm"><option value="logistic_regression">Logistic regression</option><option value="random_forest">Random forest</option></select><button id="train">Train selected model</button></div>
+      <p>Training uses only the built-in training groups. Calibration and tuning use separate groups. Evaluation uploads never enter model fitting.</p>
+      <div class="split-grid"><div><b>1,200</b><span>Train</span></div><div><b>400</b><span>Calibrate</span></div><div><b>400</b><span>Validate</span></div><div><b>600</b><span>Test</span></div></div>
+      <p id="model-detail" class="fine"></p>
+      <details><summary>Held-out classifier results and calibration</summary><p class="fine">Built-in synthetic test set; labels are latent generating actions.</p><div id="test-table"></div><div id="confusion"></div><p id="calibration-note" class="fine"></p></details>
+    </section>
+  </div>
+  <section id="analysis" hidden><div class="section-top"><div><p class="eyebrow">03 / ANALYSIS</p><h2>Evaluation workspace</h2><p id="source" class="fine"></p></div><div class="button-row"><button id="export-csv" class="secondary">Export CSV</button><button id="export-json" class="secondary">Export JSON</button></div></div>
+    <div class="stats" id="stats"></div>
+    <p id="score-note" class="fine"></p>
+    <h3>Policy comparison</h3><p class="fine">Ranked by the selected action score using episode-weighted descriptive means. Uploaded policies may contain different tasks. Independent task success is shown separately when supplied; action agreement does not imply task success.</p>
+    <div class="scroll"><table><thead><tr><th>Policy</th><th>Episodes</th><th>Action match</th><th>Action score</th><th>Task success</th><th>Mean ADE</th><th>Score vs. outcome</th></tr></thead><tbody id="policies"></tbody></table></div>
+    <div class="legend"><span><i class="teal"></i>Action score</span><span><i class="orange"></i>Independent task success</span><span>ADE: average trajectory distance (units)</span></div>
+    <h3>Inspect a trajectory</h3><div class="filter-row"><label>Policy <select id="policy-filter"><option value="">All policies</option></select></label><label class="check"><input id="failures" type="checkbox">Show mismatches / low confidence</label><label>Episode <select id="episode"></select></label></div>
+    <div class="two-col plot-row"><div><svg id="trajectory" viewBox="0 0 600 320" role="img" aria-label="Observed and reference trajectory"></svg><div class="legend"><span><i class="teal"></i>Observed</span><span><i class="grey"></i>Reference</span><span>● Start · ★ Reference goal</span></div></div><div class="episode-detail"><h4 id="episode-title"></h4><div id="detail"></div><svg id="error-plot" viewBox="0 0 500 150" role="img" aria-label="Trajectory error across time"></svg><p class="fine">Each path is translated to its own starting point. Error curves require paired reference coordinates; initial-position error is not measured.</p></div></div>
+    <details><summary>Episode results and failure cases</summary><p id="filter-count" class="fine"></p><div class="scroll tall"><table><thead><tr><th>Policy / Episode</th><th>Command</th><th>Predicted</th><th>Match</th><th>Score</th><th>Confidence</th><th>Coverage flag</th><th>ADE</th></tr></thead><tbody id="episodes-table"></tbody></table></div></details>
+    <details id="labelled-panel" hidden><summary>Checks against supplied observed-action labels</summary><p class="fine">These metrics use optional labels supplied in the CSV. Their validity depends on the source of those labels.</p><div id="labelled-table"></div></details>
+  </section>
+  <section id="methodology"><p class="eyebrow">04 / METHODOLOGY</p><h2>What the numbers mean</h2><div class="three-col"><article><h3>Observed action</h3><p>Ten motion features describe displacement, variability, path length and turning. Commands, policy IDs and task outcomes are excluded from classifier inputs.</p><p>A separate calibration set fits one temperature. Maximum class probability describes classifier confidence, not tracking reliability.</p></article><article><h3>Command consistency</h3><p><strong>L</strong> is the probability assigned to the requested action. <strong>G</strong> measures geometric alignment and motion magnitude. Validation selects <strong>A = wG + (1 − w)L</strong>.</p><p>Hard match compares predicted and commanded labels. A high match rate can still accompany poor goal completion.</p></article><article><h3>Independent evidence</h3><p>Paired references enable ADE and FDE. Optional task success must come from an independent evaluation. The bundled synthetic tasks use goal distance and obstacle collision.</p><p>Scene-group and matched-task bootstrap results are included in the exported experiment report. They do not cover real-model transfer.</p></article></div>
+    <details><summary>Research context, data assumptions and limitations</summary><p>The original research direction is automatic, action-grounded world-model evaluation for policy assessment. This implementation tests a narrower question: how useful are lightweight trajectory diagnostics on a reproducible synthetic benchmark?</p><p>It supports one fixed planar command per episode. It assumes common units, time steps and coordinate conventions. Synthetic labels can be ambiguous under noise, and calibration may fail under domain shift. The 90% selective-accuracy target is chosen on validation data and is not a future guarantee. No composite score has been validated against human judgments or generated robot videos.</p><p>WorldEval-TTDS is independent of <a href="https://arxiv.org/abs/2505.19017" target="_blank" rel="noreferrer">Li et al., WorldEval (2025)</a>. References and a reproducible experiment protocol are in the repository documentation.</p><p><a href="/experiments" download="worldeval_experiments.json">Download executed experiment JSON</a></p></details>
+  </section>
+  <footer>Tools and Techniques for Data Science · Uzair Nawaz, MSDS26059 · Research prototype · Local execution only</footer>
+</main><script src="/assets/app.js"></script></body></html>

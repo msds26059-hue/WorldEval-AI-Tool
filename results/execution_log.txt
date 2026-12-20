@@ -1,0 +1,6 @@
+Command: python experiments/run_experiments.py
+Exit status: 0
+Environment: {"python": "3.12.16", "system": "Linux", "machine": "x86_64", "processor": "", "numpy": "2.3.5", "scipy": "1.17.0", "scikit_learn": "1.8.0", "windows_tested": false, "python_311_tested": false}
+Scope: synthetic only
+Selected model: logistic_regression
+Data hashes: {"calibration.csv": "aea931dc20ab96064267a281cd177de3882a2204743a43dba8c249de8ee92341", "sample_evaluation.csv": "bafe065b391d253f28d5c8d119e1fb4ee52bc358bb2662263d74cae02ce3c833", "test.csv": "83b4c22526cc58609a4f1fc2412e82653232dae16582096e72d4f23c9521ef64", "train.csv": "85c38353330a0c6e12f2bf9f42f9b11fb4a3733a5b5ee335ad708467842c7d75", "validation.csv": "78059d3bde87808964b09fed38699a330efef4de927a4f5e5cdc3ed57a658d02"}

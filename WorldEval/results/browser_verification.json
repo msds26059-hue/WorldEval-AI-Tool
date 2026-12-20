@@ -1,0 +1,20 @@
+{
+  "browser": "System Chromium via Playwright; real local API bridge",
+  "checks": [
+    "Dashboard loads and held-out metrics render",
+    "Train button fits random forest and updates metrics",
+    "Retrain logistic regression succeeds",
+    "Synthetic demo yields 360 episodes and six policies",
+    "Policy and failure filters update episode rows",
+    "Observed/reference SVG paths and temporal error chart rendered",
+    "CSV file upload validated and evaluated",
+    "CSV export downloaded and parsed: 360 rows",
+    "JSON export downloaded and parsed: 360 episodes",
+    "Invalid CSV rejected with visible error",
+    "390px viewport has no page-level horizontal overflow",
+    "No uncaught browser JavaScript errors"
+  ],
+  "count": 12,
+  "javascript_errors": [],
+  "status": "passed"
+}

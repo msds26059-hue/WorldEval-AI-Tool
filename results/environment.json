@@ -1,0 +1,11 @@
+{
+  "python": "3.12.16",
+  "system": "Linux",
+  "machine": "x86_64",
+  "processor": "",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "scikit_learn": "1.8.0",
+  "windows_tested": false,
+  "python_311_tested": false
+}

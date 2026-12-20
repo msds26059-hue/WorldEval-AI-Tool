@@ -1,0 +1,27 @@
+{
+  "algorithm": "logistic_regression",
+  "feature_names": [
+    "mean_dx",
+    "mean_dy",
+    "std_dx",
+    "std_dy",
+    "mean_step_length",
+    "net_speed",
+    "path_efficiency",
+    "std_step_length",
+    "mean_acceleration",
+    "turn_variation"
+  ],
+  "training_groups": 120,
+  "temperature": 1.0081838944378332,
+  "geometry": {
+    "moving_scale": 0.46056823171316497,
+    "stay_scale": 0.2532341351061016,
+    "direction_baseline_stay_threshold": 0.2897844415844334
+  },
+  "mixture_weight": 0.0,
+  "decision_threshold": 0.2,
+  "confidence_threshold": 0.5700000000000001,
+  "estimator_storage": "No executable/pickled model shipped. Local app reconstructs the estimator from the deterministic distributed synthetic training/calibration data.",
+  "scope": "Synthetic planar motion only; not a world-model checkpoint or video tracker."
+}
